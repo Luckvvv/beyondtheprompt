@@ -1,0 +1,1 @@
+Place your original image assets here. See ../README.txt for the required filenames.
